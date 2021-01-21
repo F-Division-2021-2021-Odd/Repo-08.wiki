@@ -1,4 +1,4 @@
-# welcome to Engineering Exploration
+# Welcome to Engineering Exploration
 ## Project Management
 ### Need Statement
 
