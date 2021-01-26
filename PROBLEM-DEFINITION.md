@@ -26,3 +26,44 @@ As we aware of gel electrophorosis,which is one of the important process seen bi
 |04|budget|Machine is made with minimum budget|
 |05|Speed controller|it should have speed controller|
 
+### 1.3 Clients Objectives
+
+|SI No|    Objectives    |
+|-----|------------------|
+|01|Machine should be automatic|
+|02|Machine should be portable|
+|03|Machine should be rectangular and see-saw in structure|
+|04|Machine should have speed controller|
+
+### Problem definition version 1.1
+
+The machine should be built in automatic manner,it should be portable,and rectangular in shape see-saw in structure,and machine should have speed controller these are the objectives of the machine
+
+### 1.4 Identifying Constraints
+
+|SI No|    Constraints     |
+|-----|--------------------|
+|01|Weight of the machine should not cross more than 2.5 kg|
+|02|Dimension of the machine is 15cm|
+|03|Machine should work for 3-4hrs|
+|04|cost of the machine should not cross 3500RS|
+
+### Problem definition version 1.2
+
+The machine should have a dimendion of 15cm ,machine should work for atleast for 3-4 hrs,machine weight is to be 2.5kg and the cost of the machine not be exeed more than 3500RS these are the constraints of the machine
+
+### Establish functions
+|SI No|    Functions    |
+|-----|-----------------|
+|01|Machine should have ON/OFF mechanism|
+|02|Machine should have display information|
+|03|Machine have a speed controller|
+|04|Machine works on both staining and destaining of DNA/RNA/PROTEINS|
+|05|Machine have see-saw structure for mixing|
+
+### Problem definition version 1.3
+The machine have ON/OFF mechanism,it also include display information,have speed controller,machine should work for both staining and destaining,and machine have a structure of see-saw for easy maixing. these are functions of the machine
+
+
+
+
