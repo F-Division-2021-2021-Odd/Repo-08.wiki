@@ -6,4 +6,6 @@
 
 | Here are some videos on lab euipment|
 |-------------------------------------|
-![video 1](https://youtu.be/BASFHmxQx2A)
+|https://youtu.be/fGBefz6w9Rg|
+|https://youtu.be/n7WNuomsN7g|
+|https://youtu.be/BASFHmxQx2A|
