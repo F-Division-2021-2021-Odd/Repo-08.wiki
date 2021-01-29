@@ -11,7 +11,7 @@ As we aware of gel electrophorosis,which is one of the important process seen in
 |02|What should be the weight of the machine|weight of the machine should not exceed more than 2.5kg|Constraints|
 |03|Whether the machine should be portable or fixed|The machine should be portable|Objective|
 |04|What is the shape of the machine|it is rectangular in shape and see-saw in structure|Objective|
-|05|what should be the dimension of the machine|Dimension:15cm*15cm*15cm|Constraints|
+|05|what should be the dimension of the machine|Dimension:15cm×15cm×15cm|Constraints|
 |06|What must be the power consumption of machine|machine should consume about 200w|Constraints|
 |07|Whether it should have speed controller|yes the machine should contain speed controller|Objective|
 |08|What must be the budget|It should not exceed more than 3500|Constraints|
