@@ -37,7 +37,7 @@ As we aware of gel electrophorosis,which is one of the important process seen bi
 
 ### Problem definition version 1.1
 
-The machine should be built in automatic manner,it should be portable,and rectangular in shape see-saw in structure,and machine should have speed controller these are the objectives of the machine
+Designing of lab equipment is the main aim of our need statement the machine should be automatic in nature and it has to portable and machine is rectangular in shape and have see-saw structure and it should have speed controller 
 
 ### 1.4 Identifying Constraints
 
@@ -50,7 +50,7 @@ The machine should be built in automatic manner,it should be portable,and rectan
 
 ### Problem definition version 1.2
 
-The machine should have a dimendion of 15cm ,machine should work for atleast for 3-4 hrs,machine weight is to be 2.5kg and the cost of the machine not be exeed more than 3500RS these are the constraints of the machine
+Designing of lab equipment is the main aim of our need statement,the machine should be lightweight to handle,dimension of the machine is 15cm and machine work for atleast three hours and cost of the machine should not exceed more than 3500 
 
 ### Establish functions
 |SI No|    Functions    |
@@ -62,7 +62,8 @@ The machine should have a dimendion of 15cm ,machine should work for atleast for
 |05|Machine have see-saw structure for mixing|
 
 ### Problem definition version 1.3
-The machine have ON/OFF mechanism,it also include display information,have speed controller,machine should work for both staining and destaining,and machine have a structure of see-saw for easy maixing. these are functions of the machine
+
+Designing of lab equipment is the main aim of our need statement,the machine have mechanism of ON/OFF have display information have speed controller and works on both staining and destaining process have see- saw structure 
 
 
 
