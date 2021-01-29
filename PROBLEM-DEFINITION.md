@@ -1,7 +1,7 @@
 # GEL ROCKER
 ## Need Statement
 
-As we aware of gel electrophorosis,which is one of the important process seen biotechnology labs.This process is used for staining,destaining and blotting of (DNA,RNA and PROTEINS)which is carried in laboratory.We are need of the machine that can automate the laboratory process as easier as possible.
+As we aware of gel electrophorosis,which is one of the important process seen in biotechnology labs.This process is used for staining,destaining and blotting of (DNA,RNA and PROTEINS)which is carried in laboratory.We are need of the machine that can automate the laboratory process as easier as possible.
 
 ###  1.1 QUESTIONS AND ANSWERS
 
