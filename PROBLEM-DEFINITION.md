@@ -1,7 +1,7 @@
 # GEL ROCKER
 ## Need Statement
 
-As we aware of gel electrophorosis,which is one of the important process seen in biotechnology labs.This process is used for staining,destaining and blotting of (DNA,RNA and PROTEINS)which is carried in laboratory.We are need of the machine that can automate the laboratory process as easier as possible.
+As we aware of gel electrophorosis,which is one of the important process seen in biotechnology labs.This process is used for staining,destaining and blotting of (DNA,RNA and PROTEINS)and moleculer and biological mixing application , rocker are often used in the place where less aggreessive mixing is required it is basically used for gentle mixing of cell culture.We are need of the machine it should have functions which are above mentioned. 
 
 ###  1.1 QUESTIONS AND ANSWERS
 
@@ -15,7 +15,7 @@ As we aware of gel electrophorosis,which is one of the important process seen in
 |06|What must be the power consumption of machine|machine should consume about 200w|Constraints|
 |07|Whether it should have speed controller|yes the machine should contain speed controller|Objective|
 |08|What must be the budget|It should not exceed more than 3500|Constraints|
-|09|Whether it should contain display|yes it is fixed wih 4 digit LCD display|Objective|
+|09|Whether it should contain display|yes it is fixed wih 4 digit LED display|Objective|
 
 ### 1.2 BASIC SURVEY AND REQUIREMENTS
 
