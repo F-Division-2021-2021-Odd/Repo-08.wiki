@@ -10,11 +10,12 @@ As we aware of gel electrophorosis,which is one of the important process seen in
 |01|Should the machine automatic or manual|the machine should be automaic|Objective|
 |02|What should be the weight of the machine|weight of the machine should not exceed more than 2.5kg|Constraints|
 |03|Whether the machine should be portable or fixed|The machine should be portable|Objective|
-|04|What is the shape of the machine|it is rectangular in shape and see-saw in structure|Objective|
+|04|What is the shape of the machine|it is rectangular in shape and see-saw in motion|Objective|
 |05|what should be the dimension of the machine|Dimension:15cm×15cm×15cm|Constraints|
 |06|What must be the power consumption of machine|machine should consume about 200w|Constraints|
 |07|Whether it should have speed controller|yes the machine should contain speed controller|Objective|
 |08|What must be the budget|It should not exceed more than 3500|Constraints|
+|09|Whether it should contain display|yes it is fixed wih 4 digit LCD display|Objective|
 
 ### 1.2 BASIC SURVEY AND REQUIREMENTS
 
@@ -32,12 +33,12 @@ As we aware of gel electrophorosis,which is one of the important process seen in
 |-----|------------------|
 |01|Machine should be automatic|
 |02|Machine should be portable|
-|03|Machine should be rectangular and see-saw in structure|
+|03|Machine should be rectangular and see-saw in motion|
 |04|Machine should have speed controller|
-
+|05|Machine have 4 digit LED display|
 ### Problem definition version 1.1
 
-Designing of lab equipment is the main aim of our need statement the machine should be automatic in nature and it has to portable and machine is rectangular in shape and have see-saw structure and it should have speed controller 
+Designing of lab equipment is the main aim of our need statement the machine should be automatic in nature , it has to portable and machine is rectangular in shape , have see-saw motion , it should have speed controller and machine have a 4 digit LED display.
 
 ### 1.4 Identifying Constraints
 
@@ -50,7 +51,7 @@ Designing of lab equipment is the main aim of our need statement the machine sho
 
 ### Problem definition version 1.2
 
-Designing of lab equipment is the main aim of our need statement,the machine should be lightweight to handle,dimension of the machine is 15cm and machine work for atleast three hours and cost of the machine should not exceed more than 3500 
+Designing of gel rocker is the need of our statement the machine should be atomatic,the machine should be lightweight to handle,dimension of the machine is 15cm ,machine have rectangular shape and see-saw motion ,it should have speed controller and  machine work for atleast three hours , cost of the machine should not exceed more than 3500 and machine have 4 digit LED display.
 
 ### Establish functions
 |SI No|    Functions    |
@@ -59,11 +60,11 @@ Designing of lab equipment is the main aim of our need statement,the machine sho
 |02|Machine should have display information|
 |03|Machine have a speed controller|
 |04|Machine works on both staining and destaining of DNA/RNA/PROTEINS|
-|05|Machine have see-saw structure for mixing|
+|05|Machine have see-saw motion for mixing|
 
 ### Problem definition version 1.3
 
-Designing of lab equipment is the main aim of our need statement,the machine have mechanism of ON/OFF have display information have speed controller and works on both staining and destaining process have see- saw structure 
+Designing of lab equipment is the main aim of our need statement, the machine is lightweight to handle ,the cost of the machine is around 3500,the machine should work for atleast for three to four hours,the machine have mechanism of ON/OFF have display information have speed controller and works on both staining and destaining process have see-saw motion .
 
 
 
