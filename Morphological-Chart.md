@@ -8,3 +8,6 @@
 
 Conceptual Design
 
+Design 1
+
+![](https://github.com/F-Division-2021-2021-Odd/Repo-08/blob/main/IMG-0823.jpg?raw=true)
